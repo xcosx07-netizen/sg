@@ -1,0 +1,17 @@
+{
+ "item.jujutsu.sukuna_finger": "إصبع سكونا",
+ "item.jujutsu.gojo_clothes": "ملابس جوجو",
+ "key.category.jujutsu.main": "جوجوتسو",
+ "key.jujutsu.domain": "فتح المجال",
+ "key.jujutsu.revert": "الرجوع للشكل العادي",
+ "key.jujutsu.skin": "تغيير السكن",
+ "msg.jujutsu.sukuna": "سكونا! الأصابع: %s/20",
+ "msg.jujutsu.revert": "رجعت طبيعي",
+ "msg.jujutsu.skin0": "سكنك الأصلي",
+ "msg.jujutsu.skin1": "سكن يوجي",
+ "msg.jujutsu.skin2": "سكن جوجو",
+ "msg.jujutsu.nopower": "ما عندك قوة",
+ "msg.jujutsu.cooldown": "انتظر %s ثانية",
+ "msg.jujutsu.void": "الفراغ اللانهائي",
+ "msg.jujutsu.shrine": "الضريح الشرير"
+}

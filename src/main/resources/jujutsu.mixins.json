@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.srtking11.jujutsu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SkinMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

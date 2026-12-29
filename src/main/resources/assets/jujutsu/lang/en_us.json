@@ -1,0 +1,17 @@
+{
+ "item.jujutsu.sukuna_finger": "Sukuna Finger",
+ "item.jujutsu.gojo_clothes": "Gojo Clothes",
+ "key.category.jujutsu.main": "Jujutsu",
+ "key.jujutsu.domain": "Domain Expansion",
+ "key.jujutsu.revert": "Revert Form",
+ "key.jujutsu.skin": "Change Skin",
+ "msg.jujutsu.sukuna": "Sukuna! Fingers: %s/20",
+ "msg.jujutsu.revert": "Back to normal",
+ "msg.jujutsu.skin0": "Original skin",
+ "msg.jujutsu.skin1": "Yuji skin",
+ "msg.jujutsu.skin2": "Gojo skin",
+ "msg.jujutsu.nopower": "You have no cursed power",
+ "msg.jujutsu.cooldown": "Domain cooldown: %ss",
+ "msg.jujutsu.void": "Infinite Void",
+ "msg.jujutsu.shrine": "Malevolent Shrine"
+}
