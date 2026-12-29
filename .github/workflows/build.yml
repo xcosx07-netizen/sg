@@ -12,7 +12,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '9.2.1'
-      - run: unzip -o jujutsu-mod-1.21.11.zip
       - run: cp yuji.png gojo.png sukuna.png src/main/resources/assets/jujutsu/textures/skins/ 2>/dev/null || true
       - run: gradle build --stacktrace
       - uses: actions/upload-artifact@v4
